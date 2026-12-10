@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ПЛАКАТ КАК ОРУЖИЕ — виртуальный музей 1941–1945</title>
+<style>
+:root{--bg:#120b0c;--bg2:#1c1012;--red:#8c1c2b;--red2:#b8283a;--cream:#f1e8d6;--gray:#9a9189;--line:#3a2a2c;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:60px}
+body{margin:0;background:var(--bg);color:var(--cream);font:16px/1.6 Georgia,'Times New Roman',serif}
+h1,h2,h3,.sans{font-family:Impact,'Arial Narrow Bold','Helvetica Neue',Arial,sans-serif;font-weight:400;letter-spacing:.02em;text-transform:uppercase}
+nav{position:sticky;top:0;z-index:20;background:#120b0ccc;backdrop-filter:blur(8px);border-bottom:1px solid var(--line);display:flex;gap:18px;padding:12px 20px;overflow-x:auto;white-space:nowrap}
+nav a{color:var(--gray);text-decoration:none;font:13px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}nav a:hover{color:var(--cream)}
+section{padding:72px 20px;max-width:1100px;margin:auto}
+.hero{min-height:92vh;display:flex;flex-direction:column;justify-content:center;position:relative;max-width:none;overflow:hidden;background:radial-gradient(circle at 75% 40%,#5a1320 0,transparent 55%)}
+.hero>div{max-width:1100px;margin:auto;width:100%;position:relative;z-index:2}
+.tag{font:12px Arial,sans-serif;letter-spacing:.3em;color:var(--red2);text-transform:uppercase}
+h1{font-size:clamp(48px,11vw,130px);line-height:.95;margin:.2em 0}
+h1 span{color:var(--red2)}
+.sub{font-style:italic;color:var(--gray);font-size:20px;max-width:560px}
+.btn{display:inline-block;margin-top:28px;background:var(--red);color:var(--cream);border:0;padding:14px 28px;font:14px Arial,sans-serif;letter-spacing:.15em;text-transform:uppercase;cursor:pointer;text-decoration:none;transition:.25s}
+.btn:hover{background:var(--red2);transform:translateY(-2px)}
+.btn.ghost{background:none;border:1px solid var(--gray)}
+.rays{position:absolute;right:-15%;top:50%;width:90vmin;height:90vmin;transform:translateY(-50%);opacity:.55;animation:spin 120s linear infinite}
+@keyframes spin{to{transform:translateY(-50%) rotate(360deg)}}
+.stats{display:flex;gap:40px;margin-top:48px;flex-wrap:wrap}.stats b{font:48px Impact,Arial,sans-serif;color:var(--red2);display:block;line-height:1}.stats small{color:var(--gray);font:12px Arial;letter-spacing:.1em;text-transform:uppercase}
+h2{font-size:clamp(32px,6vw,56px);margin:0 0 8px}.lead{color:var(--gray);max-width:640px;margin:0 0 36px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.hall{background:var(--bg2);border:1px solid var(--line);padding:20px;cursor:pointer;text-align:left;color:inherit;font:inherit;position:relative;overflow:hidden;transition:.3s}
+.hall:before{content:"";position:absolute;left:0;top:0;height:3px;width:0;background:var(--red2);transition:.4s}
+.hall:hover{transform:translateY(-4px);border-color:var(--red)}.hall:hover:before{width:100%}
+.hall .n{font:44px Impact,Arial,sans-serif;color:var(--red);opacity:.8;line-height:1}
+.hall h3{font-size:20px;margin:8px 0 6px;line-height:1.15}.hall p{font-size:14px;color:var(--gray);margin:0}
+.posters{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:22px}
+.frame{background:var(--bg2);border:1px solid var(--line);cursor:pointer;padding:12px;transition:.3s;text-align:left;color:inherit;font:inherit}
+.frame:hover{transform:translateY(-6px) rotate(-.4deg);box-shadow:0 18px 40px #000a}
+.frame svg{width:100%;display:block;aspect-ratio:3/4}
+.frame .cap{padding:12px 4px 2px}.frame .cap b{display:block;font-size:15px;line-height:1.3}.frame .cap small{color:var(--gray);font:12px Arial}
+.modal{position:fixed;inset:0;background:#000d;z-index:50;display:none;align-items:center;justify-content:center;padding:16px;overflow-y:auto}
+.modal.on{display:flex}.box{background:var(--bg2);border:1px solid var(--red);max-width:860px;width:100%;max-height:92vh;overflow-y:auto;padding:26px;position:relative;animation:pop .3s}
+@keyframes pop{from{opacity:0;transform:scale(.96)}}
+.x{position:absolute;right:12px;top:8px;background:none;border:0;color:var(--cream);font-size:30px;cursor:pointer}
+.two{display:grid;grid-template-columns:minmax(0,260px) 1fr;gap:26px}@media(max-width:640px){.two{grid-template-columns:1fr}}
+.kv{border-top:1px solid var(--line);padding:9px 0;font-size:15px}.kv b{font:12px Arial;letter-spacing:.15em;text-transform:uppercase;color:var(--red2);display:block}
+.note{font:12px/1.5 Arial,sans-serif;color:var(--gray);border-left:3px solid var(--red);padding-left:12px;margin-top:16px}
+.tl{margin-top:20px}.tl input{width:100%;accent-color:var(--red2)}
+.years{display:flex;justify-content:space-between;font:14px Impact,Arial;color:var(--gray);letter-spacing:.1em}.years .a{color:var(--red2)}
+.ev{background:var(--bg2);border:1px solid var(--line);padding:24px;margin-top:18px;min-height:210px}
+.ev li{margin:8px 0}.ev h3{font-size:34px;color:var(--red2);margin:0 0 6px}
+.q{background:var(--bg2);border:1px solid var(--line);padding:26px}
+.opt{display:block;width:100%;text-align:left;background:none;border:1px solid var(--line);color:var(--cream);padding:12px 16px;margin:8px 0;font:inherit;cursor:pointer;transition:.2s}
+.opt:hover{border-color:var(--gray)}.opt.ok{background:#1f4a2c;border-color:#3b8a53}.opt.bad{background:#5a1320;border-color:var(--red2)}
+.bar{height:4px;background:var(--line);margin-bottom:18px}.bar i{display:block;height:100%;background:var(--red2);transition:.4s}
+label{display:block;font:12px Arial;letter-spacing:.12em;text-transform:uppercase;color:var(--gray);margin:18px 0 6px}
+select,textarea{width:100%;background:var(--bg);color:var(--cream);border:1px solid var(--line);padding:10px;font:inherit}
+.chips{display:flex;gap:8px;flex-wrap:wrap}.chip{border:1px solid var(--line);background:none;color:var(--cream);padding:7px 14px;cursor:pointer;font:13px Arial}.chip.on{background:var(--red);border-color:var(--red2)}
+.card{background:var(--cream);color:#1a1012;padding:24px;margin-top:22px;border:6px double var(--red)}.card h3{color:var(--red);margin:0 0 10px;font-size:26px}.card p{margin:6px 0}
+footer{border-top:1px solid var(--line);padding:40px 20px;text-align:center;color:var(--gray);font:13px/1.6 Arial,sans-serif}
+.reveal{opacity:0;transform:translateY(24px);transition:.8s}.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rays{animation:none}.reveal{opacity:1;transform:none}}
+</style></head><body>
+<nav><a href="#top">Вход</a><a href="#halls">Залы</a><a href="#posters">Экспонаты</a><a href="#time">Хроника</a><a href="#quiz">Викторина</a><a href="#cmp">Сравнение</a><a href="#lab">Лаборатория</a><a href="#book">Отзывы</a></nav>
+
+<section class="hero" id="top"><svg class="rays" viewBox="-100 -100 200 200" aria-hidden="true"><g id="r"></g></svg>
+<div><div class="tag">Виртуальный музей · 1941–1945</div>
+<h1>Плакат<br>как <span>оружие</span></h1>
+<p class="sub">Искусство. Война. Память. История Великой Отечественной войны через советский агитационный плакат.</p>
+<a class="btn" href="#halls">Начать путешествие</a> <a class="btn ghost" href="#lab">В лабораторию</a>
+<div class="stats"><div><b>8</b><small>тематических залов</small></div><div><b>29</b><small>экспонатов</small></div><div><b>1941–45</b><small>годы исследования</small></div></div></div></section>
+
+<section id="halls" class="reveal"><h2>Восемь залов</h2><p class="lead">Маршрут от первых дней войны до Победы. Нажмите на зал, чтобы войти.</p><div class="bar"><i id="pr" style="width:0"></i></div><small id="pt" class="sans" style="color:var(--gray);display:block;margin:-8px 0 16px;font-size:12px"></small><div class="grid" id="hg"></div></section>
+
+<section id="posters" class="reveal"><h2>Главные экспонаты</h2><p class="lead">Шесть произведений исследования и дополнительные работы из музейных каталогов. У работ с пометкой «автор уточняется» подпись нужно сверить по репродукции. Откройте карточку, чтобы увидеть анализ цвета, композиции и текста.</p><div class="posters" id="pg"></div>
+<p class="note">Изображения на карточках — условные графические схемы композиции, а не репродукции. Подлинные репродукции добавляются после проверки атрибуции и источника (музейные каталоги, архивы).</p></section>
+
+<section id="time" class="reveal"><h2>Хроника войны</h2><p class="lead">Двигайте ползунок и смотрите, как менялись события и интонация плаката.</p>
+<div class="tl"><div class="years" id="yr"></div><input type="range" id="tr" min="0" max="4" value="0" aria-label="Год"></div><div class="ev" id="ev"></div></section>
+
+<section id="quiz" class="reveal"><h2>Викторина</h2><p class="lead">Проверьте, как внимательно вы прошли музей.</p><div class="q" id="qz"></div></section>
+
+<section id="cmp" class="reveal"><h2>Сравнение</h2><p class="lead">Выберите два плаката и сопоставьте их по цвету, композиции и эмоции.</p><div style="display:flex;gap:12px;flex-wrap:wrap"><select id="c1" style="flex:1;min-width:200px"></select><select id="c2" style="flex:1;min-width:200px"></select></div><div id="cm" style="margin-top:20px"></div></section>
+<section id="lab" class="reveal"><h2>Лаборатория зрителя</h2><p class="lead">Станьте музейным исследователем: проанализируйте плакат по пяти критериям и получите карточку.</p>
+<label>Плакат</label><select id="lp"></select>
+<label>Главный образ</label><div class="chips" data-k="image"></div>
+<label>Доминирующий цвет</label><div class="chips" data-k="color"></div>
+<label>Композиция</label><div class="chips" data-k="comp"></div>
+<label>Эмоция</label><div class="chips" data-k="emo"></div>
+<label>Что говорит текст плаката?</label><textarea id="lt" rows="2" placeholder="Своими словами"></textarea>
+<button class="btn" id="mk">Создать карточку</button><div id="out"></div></section>
+
+<section id="book" class="reveal"><h2>Книга отзывов</h2><p class="lead">Какой плакат произвёл на вас самое сильное впечатление и почему?</p><label>Плакат</label><select id="gp"></select><label>Ваше впечатление</label><textarea id="gt" rows="3"></textarea><button class="btn" id="gs">Оставить запись</button><div id="gl" style="margin-top:20px"></div><p class="note">Записи сохраняются только в вашем браузере и другим посетителям не видны.</p></section>
+<footer>Виртуальный музей «Плакат как оружие» · учебный проект · прототип<br>Подписи и атрибуцию экспонатов необходимо сверять по музейным каталогам.</footer>
+
+<div class="modal" id="md"><div class="box"><button class="x" id="mx" aria-label="Закрыть">×</button><div id="mb"></div></div></div>
+
+<script>
+const H=[["Когда началась война","22 июня 1941 года, первые дни войны, первые агитационные плакаты и «Окна ТАСС».","Интерактивная шкала 1941–1945."],["Голос Родины","Родина как мать, семья и родной дом.","Разбор плаката Тоидзе по элементам."],["Лицо защитника","Героизм, воинский долг, преемственность поколений.","Галерея героев: воин, мать, труженик тыла, партизан."],["Лицо врага","Сатира, карикатура, гротеск.","Исследование приёмов сатиры."],["Защити! Спаси! Помоги!","Мирные жители, дети, материнство, ответственность.","Как художник передаёт тревогу."],["Труд — тоже фронт","Повседневность, труд, помощь армии.","Плакат обращался не только к солдату."],["Народ и сопротивление","Партизанское движение, единство фронта и тыла.","Карта образов сопротивления."],["Оружие смеха","Сатирический плакат и психологическое воздействие юмора.","Расшифровка визуальных метафор."],["От обороны к Победе","Как менялась визуальная интонация плаката.","Сравнение по датам, композиции, лозунгам."],["Победа","Окончание войны, победное настроение, историческая память.","Хронология 1945 года."],["Мастера военного плаката","Тоидзе, Кукрыниксы, Корецкий; также В. Иванов, Н. Жуков, А. Кокорекин.","Сравнение трёх подходов."],["Как работает плакат?","Цвет, композиция, лозунг, символы, эмоции.","Конструктор анализа и викторина."]];
+const P=[
+{t:"Родина-мать зовёт!",a:"И. Тоидзе",y:1941,th:"Родина и призыв",hall:2,bg:"#a3202f",img:"Женщина-Родина с военной присягой в руках",col:"Красный",comp:"Центральная фигура, штыки на заднем плане",emo:"Призыв",d:"Один из самых узнаваемых плакатов войны. Родина обращается к зрителю напрямую, как мать, и просит о защите.",s:"red"},
+{t:"Беспощадно разгромим и уничтожим врага!",a:"Кукрыниксы",y:1941,th:"Образ противника",hall:4,bg:"#6b1a22",img:"Красноармеец и образ врага",col:"Красный",comp:"Диагональное движение, штык",emo:"Решимость",d:"Работа творческого коллектива Куприянова, Крылова и Соколова. Образ врага строится средствами сатиры и гротеска.",s:"diag"},
+{t:"Бьёмся мы здорово, колем отчаянно — внуки Суворова, дети Чапаева",a:"Кукрыниксы",y:1941,th:"Историческая преемственность",hall:3,bg:"#7a5a2a",img:"Красноармеец-защитник, связь с героями прошлого",col:"Тёплые землистые тона",comp:"Движение вперёд, героическая фигура",emo:"Гордость",d:"Плакат связывает защитников 1941 года с героями русской и советской военной истории.",s:"diag"},
+{t:"Будь героем!",a:"В. Корецкий",y:1941,th:"Героизм и семья",hall:3,bg:"#8c1c2b",img:"Героизм и образ семьи",col:"Красный",comp:"Крупный план",emo:"Мужество",d:"Плакат Виктора Корецкого, где тема героизма соединена с темой семьи и ответственности.",s:"red"},
+{t:"Воин Красной Армии, спаси!",a:"В. Корецкий",y:1942,th:"Защита мирных жителей",hall:5,bg:"#3a1418",img:"Мирные жители, нуждающиеся в защите",col:"Тёмные тона с красным акцентом",comp:"Фотомонтаж, напряжённый крупный план",emo:"Тревога",d:"Эмоциональное обращение к солдату от имени тех, кого нужно защитить. Тревога создаётся композицией и монтажом.",s:"dark"},
+{t:"Потеряла я колечко…",a:"Кукрыниксы",y:1943,th:"Сатира и юмор",hall:8,bg:"#c9b88a",img:"Сатирическая сценка с ироничным текстом",col:"Светлый фон",comp:"Плоская сатирическая сцена",emo:"Ирония",d:"Плакат 1943 года, где юмор и ирония работают как оружие, а текст играет с узнаваемой песенной интонацией.",s:"light"},
+{t:"Отомсти!",a:"Д. Шмаринов",y:1942,th:"Страдания мирного населения",hall:5,bg:"#2a1012",img:"Женщина с убитой дочерью на руках",col:"Тёмные тона и зарево пожара",comp:"Женская фигура во весь рост, пожарище на заднем плане",emo:"Горе и гнев",d:"Плакат о страданиях людей на оккупированных территориях. Женщина держит на руках убитую дочь, за её спиной зарево пожара.",s:"dark"},
+{t:"Не болтай!",a:"Н. Ватолина, Н. Денисов",y:1941,th:"Бдительность",hall:1,bg:"#7a1c26",img:"Предупреждение о шпионах и диверсантах",col:"Уточняется по репродукции",comp:"Уточняется по репродукции",emo:"Настороженность",d:"Плакат напоминает о диверсантах и шпионах, действовавших в стране в начале войны, и призывает к бдительности.",s:"red"},
+{t:"Родина, встречай героев!",a:"Л. Голованов",y:1945,th:"Встреча победителей",hall:10,bg:"#8c1c2b",img:"Возвращение победителей",col:"Уточняется по репродукции",comp:"Уточняется по репродукции",emo:"Торжество",d:"Плакат 1945 года о возвращении победителей. В нём слышны радость встречи и память о цене Победы.",s:"red"},
+{t:"Ты чем помог фронту?",a:"Д. Моор",y:1941,th:"Личная ответственность",hall:6,bg:"#6b1a22",img:"Красноармеец указывает на зрителя",col:"Уточняется по репродукции",comp:"Красноармеец показывает пальцем на зрителя",emo:"Вопрос к совести",d:"Красноармеец указывает на зрителя и спрашивает, чем тот помог фронту. Плакат обращён к каждому, в том числе к людям в тылу.",s:"diag"},
+{t:"Всё для фронта! Всё для победы!",a:"Эль Лисицкий",y:1941,th:"Труд и помощь фронту",hall:6,bg:"#3a1418",img:"Военное производство и труд в тылу",col:"Уточняется по репродукции",comp:"Уточняется по репродукции",emo:"Мобилизация",d:"Плакат о военном производстве и труде в тылу. Создан в 1941 году, опубликован в 1942-м.",s:"dark"},
+{t:"Наше дело правое. Победа будет за нами",a:"В. Серов",y:1941,th:"Единство народа",hall:7,bg:"#8c1c2b",img:"Уверенность в победе",col:"Уточняется по репродукции",comp:"Уточняется по репродукции",emo:"Уверенность",d:"Текст плаката — слова из обращения В. М. Молотова к советскому народу в начале войны. Плакат внушает уверенность в победе и объединяет людей общей целью.",s:"red"}];
+const G=["Добро пожаловать в музей. 22 июня 1941 года началась война, и почти сразу на улицах появились первые плакаты. С конца июня выходили «Окна ТАСС». Плакат стал самым быстрым способом обратиться к миллионам людей. Посмотрите, как это начиналось.","Перед вами зал о Родине. Здесь главный экспонат — плакат Ираклия Тоидзе «Родина-мать зовёт!» (1941). Обратите внимание на взгляд, жест и красный цвет. Как они превращают изображение в призыв?","В этом зале образ защитника. Плакаты Корецкого и Кукрыниксов говорят о мужестве и о связи поколений. Найдите, чем художники подчёркивают силу и решимость героя.","Здесь враг показан средствами сатиры. Кукрыниксы используют карикатуру, гротеск и преувеличение. Подумайте, зачем художнику нужно обесценить образ угрозы.","Этот зал о тех, кого нужно защитить. В плакате Корецкого «Воин Красной Армии, спаси!» (1942) тревога строится композицией и монтажом. Что вы чувствуете, глядя на него?","Война шла и в тылу. Плакаты обращались к рабочим, колхозникам, женщинам, призывали трудиться и беречь ресурсы. Эта тема ещё ждёт своих экспонатов.","Зал о народном сопротивлении и единстве фронта и тыла. Плакат поддерживал веру в общую борьбу. Подбор экспонатов впереди.","Смех тоже был оружием. Плакат Кукрыниксов «Потеряла я колечко…» (1943) играет с узнаваемой интонацией. Попробуйте расшифровать метафору.","Сравните плакаты разных лет. В 1941-м интонация тревожная и призывная, к 1943-му появляется больше иронии и уверенности. Двигайте ползунок на хронике.","Победа. Плакаты 1945 года говорят языком торжества и памяти. Это финал исторического маршрута.","Мастера плаката: Ираклий Тоидзе, Кукрыниксы (Куприянов, Крылов и Соколов) и Виктор Корецкий. У каждого свой почерк. Сравните их в разделе сравнения.","Финальный зал, лаборатория. Теперь вы исследователь: определите, как цвет, композиция, текст и символы создают главную идею плаката."];
+const O=P.slice(),C="Уточняется по репродукции",U=" Название и дата взяты из музейных каталогов. Автора и год нужно сверить по репродукции.",SS=["red","diag","dark","red"],BG=["#8c1c2b","#6b1a22","#3a1418","#7a1c26"];
+const mk=(t,a,y,hall,th,emo,k)=>({t,a,y,th,hall,bg:BG[k%4],img:th,col:C,comp:C,emo,d:"Плакат по теме зала: «"+th+"»."+U,s:SS[k%4]});
+const E=[[0,1],[11,1],["За Родину, за честь, за свободу!","В. Иванов",1941,1,"Призыв к защите Родины","Призыв"],["На Отечественную войну","В. Виноградов, Я. Николаев",1941,1,"Призыв к защите Родины","Призыв"],
+[3,2],["Наши силы неисчислимы","В. Корецкий",1941,2,"Образ защитника","Уверенность"],[2,2],["Бей врага, как его били отцы и старшие братья — матросы Октября","С. Боим",1941,2,"Преемственность поколений","Решимость"],
+[1,3],["Наполеон потерпел поражение. То же будет и с зазнавшимся Гитлером!","Кукрыниксы",1941,3,"Сатира и историческая аналогия","Насмешка"],["Бей фашистского гада!","А. Кокорекин",1941,3,"Образ врага","Решимость"],["Раздавить фашистское чудовище!","Д. Шмаринов",1941,3,"Образ врага","Ненависть к врагу"],
+[9,4],[10,4],["Каждый удар молота — удар по врагу!","В. Дени, Н. Долгоруков",1941,4,"Труд на заводах","Мобилизация"],["Чем крепче тыл — тем крепче фронт!","О. Эйгес",1941,4,"Единство фронта и тыла","Единство"],["Больше хлеба для фронта и тыла!","Н. Денисов, Н. Ватолина",1941,4,"Продовольствие для фронта","Мобилизация"],
+[4,5],[6,5],["Фашизм — злейший враг детей!","автор уточняется",1942,5,"Защита детей","Тревога"],["Фашистские захватчики угоняют советских людей в немецкое рабство. Воин Красной Армии, освободи!","автор уточняется",1943,5,"Освобождение людей","Гнев и надежда"],
+["Вставай в ряды фронтовых подруг, дружинница — бойцу помощник и друг!","автор уточняется",1941,6,"Женщины в помощь армии","Призыв"],["На трактор девушки садятся смело…","Т. Ерёмина",1941,6,"Женщины в труде","Бодрость"],["Женщины! Изучайте производство. Заменяйте рабочих, ушедших на фронт!","автор уточняется",1943,6,"Женщины на производстве","Призыв"],
+[5,7],["Превращение «фрицев»","Кукрыниксы","1942–1943",7,"Сатирический сюжет","Ирония"],
+["Дождались","автор уточняется",1945,8,"Ожидание Победы","Радость"],[8,8],["Дойдём до Берлина!","Л. Голованов",1944,8,"Путь к Победе","Уверенность"]];
+P.length=0;E.forEach((r,k)=>P.push(typeof r[0]==="number"?Object.assign({},O[r[0]],{hall:r[1]}):mk(...r,k)));
+H.length=0;H.push(["Голос Родины","Призывы к защите Отечества и образ Родины.","Главный экспонат: «Родина-мать зовёт!» Тоидзе."],["Лицо защитника","Мужество, решительность и преемственность поколений.","Как художники передают боевой настрой."],["Лицо врага","Сатирический образ противника: карикатура, гротеск, контраст.","Приёмы сатиры."],["Труд — тоже фронт","Роль тыла, заводы, производство продовольствия.","Победа зависела и от тыла."],["Защити! Спаси!","Защита мирного населения, материнство, освобождение людей.","Главный экспонат: «Воин Красной Армии, спаси!» Корецкого."],["Женщины на войне","Участие женщин в общественной жизни, помощи армии и труде.","Образ женщины в плакате."],["Оружие сатиры","Юмор и сатира Кукрыниксов.","Сюда будут добавлены фотографии с выставки Кукрыниксов, сделанные автором проекта."],["Дорога к Победе","Завершающий период войны и тема Победы.","Как менялось настроение плаката."]);
+G.length=0;G.push("Первый зал о Родине. Образ матери-Родины и призыв к защите страны стали главными в первых плакатах 1941 года. Посмотрите, как жест и взгляд обращены к зрителю.","Здесь образ воина. Художники показывают решительность и связь поколений: защитники 1941 года продолжают дело героев прошлого.","Образ врага построен на сатире: карикатура, гротеск, преувеличение. Подумайте, зачем художнику нужно обесценить образ угрозы.","Победа зависела и от тыла. Плакаты обращались к рабочим, колхозникам и ко всем, кто мог помочь фронту.","Зал о защите мирных жителей, детей и материнстве. Обратите внимание, как композиция передаёт тревогу.","Женщины работали на заводах, в поле и помогали армии. Посмотрите, как плакат обращается к ним.","Юмор и ирония тоже были оружием. Здесь же будут фотографии с выставки Кукрыниксов.","Последний зал: ожидание Победы, возвращение героев, завершение войны.");
+const X={};const V=new Set();function prog(){$('#pr').style.width=V.size/H.length*100+'%';$('#pt').textContent='Пройдено залов: '+V.size+' из '+H.length}
+function say(i){stopS();const s=window.speechSynthesis,m=document.getElementById('vs');if(!s||!window.SpeechSynthesisUtterance){m.textContent='Озвучка недоступна в этом браузере. Прочитайте текст экскурсовода выше.';return}
+const go=()=>{const v=s.getVoices().find(x=>/^ru/i.test(x.lang)),u=new SpeechSynthesisUtterance(G[i]);u.lang='ru-RU';if(v)u.voice=v;u.onend=()=>{m.textContent=''};m.textContent=v?'Идёт озвучка…':'Русский голос не найден, звук может не воспроизвестись. Установите русский голос в настройках речи устройства.';s.speak(u)};
+if(s.getVoices().length)go();else{let d=0;s.onvoiceschanged=()=>{if(!d){d=1;go()}};setTimeout(()=>{if(!d){d=1;go()}},800)}}
+function stopS(){try{speechSynthesis.cancel()}catch(e){}}
+function hn(i){const b=document.querySelectorAll('.hall')[i];if(b)b.click()}
+const EV=[["1941","Начало войны","<li>22 июня: нападение Германии на СССР.</li><li>С конца июня выходят «Окна ТАСС».</li><li>Появляются первые плакаты: «Родина-мать зовёт!», «Будь героем!».</li>","Призыв, тревога, мобилизация."],["1942","Оборона","<li>Тяжёлые бои на фронтах, эвакуация промышленности.</li><li>Плакаты говорят о защите близких, как «Воин Красной Армии, спаси!».</li>","Тревога, долг, личная ответственность."],["1943","Перелом","<li>2 февраля: завершение Сталинградской битвы.</li><li>Летом: Курская битва.</li><li>В плакате растёт доля сатиры и иронии: «Потеряла я колечко…».</li>","Уверенность, ирония, насмешка над врагом."],["1944","Освобождение","<li>Январь: прорыв блокады Ленинграда завершён снятием осады.</li><li>Красная Армия выходит за границы СССР.</li>","Наступление, движение вперёд."],["1945","Победа","<li>Май: взятие Берлина и капитуляция Германии.</li><li>9 мая в СССР отмечают День Победы.</li><li>Плакат становится образом памяти и торжества.</li>","Торжество, память, мир."]];
+const Q=[["Кто автор плаката «Родина-мать зовёт!»?",["И. Тоидзе","В. Корецкий","Кукрыниксы"],0,"Плакат создал Ираклий Тоидзе в 1941 году."],["Сколько художников входят в Кукрыниксы?",["Два","Три","Пять"],1,"Куприянов, Крылов и Соколов. Название составлено из начал их фамилий и псевдонима Крылова."],["В каком году создан плакат «Потеряла я колечко…»?",["1941","1942","1943"],2,"Это сатирический плакат 1943 года."],["Какой плакат Корецкого относится к 1942 году?",["Будь героем!","Воин Красной Армии, спаси!","Родина-мать зовёт!"],1,"«Воин Красной Армии, спаси!» — 1942."],["Какой приём характерен для зала «Лицо врага»?",["Пейзаж","Гротеск и карикатура","Натюрморт"],1,"Сатира и гротеск высмеивают и обесценивают образ врага."],["Какой цвет чаще всего подчёркивает призыв в плакатах 1941 года?",["Красный","Голубой","Зелёный"],0,"Красный: цвет тревоги, энергии и знамени."]];
+const $=s=>document.querySelector(s),md=$('#md'),mb=$('#mb');
+// rays
+let rs='';for(let i=0;i<24;i++){rs+=`<path d="M0 0L${(100*Math.cos(i*Math.PI/12-.07)).toFixed(1)} ${(100*Math.sin(i*Math.PI/12-.07)).toFixed(1)}L${(100*Math.cos(i*Math.PI/12+.07)).toFixed(1)} ${(100*Math.sin(i*Math.PI/12+.07)).toFixed(1)}Z" fill="${i%2?'#8c1c2b':'#5a1320'}"/>`}$('#r').innerHTML=rs;
+function art(p){const l=p.s==='light',f=l?'#1a1012':'#f1e8d6';let m='';
+if(p.s==='red')m=`<circle cx="150" cy="170" r="70" fill="${f}" opacity=".9"/><rect x="95" y="240" width="110" height="150" fill="${f}" opacity=".9"/><path d="M20 400L60 90M70 400L90 110M280 400L240 90M230 400L215 110" stroke="${f}" stroke-width="5"/>`;
+else if(p.s==='diag')m=`<path d="M0 400L300 150L300 220L0 400Z" fill="${f}" opacity=".85"/><circle cx="210" cy="110" r="45" fill="${f}" opacity=".9"/><path d="M40 60L250 330" stroke="#120b0c" stroke-width="6"/>`;
+else if(p.s==='dark')m=`<circle cx="150" cy="200" r="110" fill="#8c1c2b"/><circle cx="150" cy="200" r="70" fill="${f}" opacity=".9"/><path d="M0 0L300 400" stroke="#b8283a" stroke-width="10"/>`;
+else m=`<circle cx="150" cy="160" r="55" fill="none" stroke="${f}" stroke-width="8"/><circle cx="150" cy="105" r="14" fill="#b8283a"/><path d="M60 330Q150 250 240 330" stroke="${f}" stroke-width="8" fill="none"/>`;
+const ty=p.t.length>30?[...p.t.slice(0,26)+'…']:p.t;
+return `<svg viewBox="0 0 300 400" role="img" aria-label="Схема композиции: ${p.t}"><rect width="300" height="400" fill="${p.bg}"/>${m}<rect y="340" width="300" height="60" fill="#120b0c" opacity=".78"/><text x="150" y="378" text-anchor="middle" fill="#f1e8d6" font-family="Impact,Arial,sans-serif" font-size="19" letter-spacing="1">${p.y}</text></svg>`}
+function open(h){stopS();mb.innerHTML=h;md.classList.add('on');md.scrollTop=0}
+$('#mx').onclick=()=>md.classList.remove('on');md.onclick=e=>{if(e.target===md)md.classList.remove('on')};addEventListener('keydown',e=>{if(e.key==='Escape')md.classList.remove('on')});
+$('#hg').innerHTML=H.map((h,i)=>`<button class="hall" data-i="${i}"><div class="n">${String(i+1).padStart(2,'0')}</div><h3>${h[0]}</h3><p>${h[1]}</p></button>`).join('');
+document.querySelectorAll('.hall').forEach(b=>b.onclick=()=>{const i=+b.dataset.i,h=H[i];V.add(i);prog();const ps=P.map((p,j)=>[p,j]).filter(([p,j])=>p.hall===i+1||(X[i+1]||[]).includes(j));
+open(`<div class="tag">Зал ${i+1} из ${H.length}</div><h2>${h[0]}</h2><p>${h[1]}</p><div class="note" style="font-size:15px;font-style:italic">Экскурсовод: «${G[i]}»</div><div style="height:12px"></div><div class="kv"><b>Особенность зала</b>${h[2]}</div><div class="kv"><b>Экспонаты</b>${ps.length?ps.map(([p,j])=>`<a href="#posters" style="color:#b8283a" onclick="pc(${j});return false">${p.t}</a> (${p.a}, ${p.y})`).join('<br>'):'Экспонаты зала будут подобраны по архивам и каталогам после проверки атрибуции.'}</div><div style="display:flex;justify-content:space-between;gap:8px;margin-top:18px"><button class="btn ghost" style="margin:0" onclick="hn(${i-1})">← Предыдущий</button><button class="btn" style="margin:0" onclick="hn(${i+1})">Следующий →</button></div>`)});
+$('#pg').innerHTML=P.map((p,i)=>`<button class="frame" onclick="pc(${i})">${art(p)}<div class="cap"><b>${p.t.length>48?p.t.slice(0,46)+'…':p.t}</b><small>${p.a} · ${p.y}</small></div></button>`).join('');
+window.pc=i=>{const p=P[i];open(`<div class="two"><div><div style="overflow:hidden;border:1px solid var(--line)"><div id="zm" style="transform-origin:50% 40%;transition:.2s">${art(p)}</div></div><label>Увеличение</label><input type="range" min="1" max="3" step=".1" value="1" style="width:100%;accent-color:#b8283a" oninput="zm.style.transform='scale('+this.value+')'"></div><div><div class="tag">Экспонат ${String(i+1).padStart(2,'0')} · Зал ${p.hall}</div><h2 style="font-size:30px">${p.t}</h2><p>${p.d}</p><div class="kv"><b>Автор и год</b>${p.a}, ${p.y}</div><div class="kv"><b>Тема</b>${p.th}</div><div class="kv"><b>Цвет</b>${p.col}</div><div class="kv"><b>Композиция</b>${p.comp}</div><div class="kv"><b>Эмоциональное воздействие</b>${p.emo}</div><div class="note">Схема композиции условная. Источник репродукции указывается после подбора.</div></div></div>`)};
+// timeline
+$('#yr').innerHTML=EV.map((e,i)=>`<span id="y${i}">${e[0]}</span>`).join('');
+function tl(){const i=+$('#tr').value,e=EV[i];document.querySelectorAll('.years span').forEach((s,j)=>s.className=j===i?'a':'');$('#ev').innerHTML=`<h3>${e[0]} · ${e[1]}</h3><ul>${e[2]}</ul><div class="kv"><b>Настроение плаката</b>${e[3]}</div>`}$('#tr').oninput=tl;tl();
+// quiz
+let qi=0,sc=0;function qr(){const q=$('#qz');if(qi>=Q.length){const m=sc>=5?'Вы настоящий исследователь!':sc>=3?'Хороший результат, загляните в залы ещё раз.':'Пройдите музей по залам и попробуйте снова.';q.innerHTML=`<h3 style="font-size:40px;color:#b8283a">${sc} из ${Q.length}</h3><p>${m}</p><button class="btn" onclick="qi=0;sc=0;qr()">Пройти заново</button>`;return}
+const c=Q[qi];q.innerHTML=`<div class="bar"><i style="width:${qi/Q.length*100}%"></i></div><div class="tag">Вопрос ${qi+1} из ${Q.length}</div><h3 style="font-size:24px;text-transform:none;font-family:Georgia,serif;margin:8px 0">${c[0]}</h3>${c[1].map((o,i)=>`<button class="opt" data-i="${i}">${o}</button>`).join('')}<div id="fb"></div>`;
+q.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const i=+b.dataset.i;q.querySelectorAll('.opt').forEach(x=>{x.disabled=true;if(+x.dataset.i===c[2])x.classList.add('ok')});if(i===c[2])sc++;else b.classList.add('bad');$('#fb').innerHTML=`<p class="note">${c[3]}</p><button class="btn" onclick="qi++;qr()">Дальше</button>`})}qr();
+// lab
+$('#lp').innerHTML=P.map((p,i)=>`<option value="${i}">${p.t} (${p.a}, ${p.y})</option>`).join('');
+const O={image:["Человек","Группа людей","Символ","Образ врага"],color:["Красный","Чёрный","Светлый","Землистые тона"],comp:["Центральная","Диагональная","Крупный план","Фотомонтаж"],emo:["Призыв","Тревога","Гордость","Ирония"]},S={};
+document.querySelectorAll('.chips').forEach(c=>{const k=c.dataset.k;c.innerHTML=O[k].map(o=>`<button class="chip">${o}</button>`).join('');c.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{c.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));b.classList.add('on');S[k]=b.textContent})});
+$('#mk').onclick=()=>{const p=P[$('#lp').value];$('#out').innerHTML=`<div class="card"><div class="tag">Карточка исследователя</div><h3>${p.t}</h3><p><b>Автор:</b> ${p.a}, ${p.y}</p><p><b>Образ:</b> ${S.image||'—'}</p><p><b>Цвет:</b> ${S.color||'—'}</p><p><b>Композиция:</b> ${S.comp||'—'}</p><p><b>Эмоция:</b> ${S.emo||'—'}</p><p><b>Текст:</b> ${$('#lt').value.replace(/</g,'&lt;')||'—'}</p><p style="font-size:13px;color:#6b1a22"><b>Для сравнения (музейная версия):</b> цвет — ${p.col}; композиция — ${p.comp}; эмоция — ${p.emo}.</p></div>`};
+['#c1','#c2'].forEach((s,k)=>{$(s).innerHTML=P.map((p,i)=>`<option value="${i}">${p.t.length>40?p.t.slice(0,38)+'…':p.t}</option>`).join('');$(s).value=k?5:0;$(s).onchange=cmp});
+function cmp(){const a=P[$('#c1').value],b=P[$('#c2').value],r=[['Автор',x=>x.a],['Год',x=>x.y],['Тема',x=>x.th],['Цвет',x=>x.col],['Композиция',x=>x.comp],['Эмоция',x=>x.emo]];$('#cm').innerHTML=`<div class="two" style="grid-template-columns:1fr 1fr"><div>${art(a)}</div><div>${art(b)}</div></div>`+r.map(([n,f])=>`<div class="kv" style="display:grid;grid-template-columns:1fr 1fr;gap:12px"><b style="grid-column:1/3">${n}</b><span>${f(a)}</span><span>${f(b)}</span></div>`).join('')}cmp();
+$('#gp').innerHTML=P.map((p,i)=>`<option value="${i}">${p.t.length>40?p.t.slice(0,38)+'…':p.t}</option>`).join('');
+let M=[];try{M=JSON.parse(localStorage.getItem('gb')||'[]')}catch(e){}
+function gr(){$('#gl').innerHTML=M.map(x=>`<div class="kv"><b>${x.p}</b>${x.t}</div>`).join('')||'<p class="note">Пока нет записей.</p>'}gr();
+$('#gs').onclick=()=>{const t=$('#gt').value.trim().replace(/</g,'&lt;');if(!t)return;M.unshift({p:P[$('#gp').value].t,t});M=M.slice(0,30);try{localStorage.setItem('gb',JSON.stringify(M))}catch(e){}$('#gt').value='';gr()};
+prog();
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.08});document.querySelectorAll('.reveal').forEach(e=>io.observe(e));
+</script></body></html>
